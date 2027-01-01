@@ -1,0 +1,1 @@
+const C='plass-re4-v1';self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(['./','./index.html','./manifest.json','./icon.svg','https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js']))));self.addEventListener('fetch',e=>{if(e.request.method==='GET')e.respondWith(fetch(e.request).catch(()=>caches.match(e.request)))});
